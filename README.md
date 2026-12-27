@@ -1,0 +1,2 @@
+# MIDB
+Mini-Intein Database
